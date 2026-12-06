@@ -31,21 +31,3 @@ The subscription form (`ertesites/`, `en/notify/`, and the contact section of bo
 ## Checks
 
 `npm run check` checks the built language editions, expected survey dimensions, respondent totals, mount points, local assets, IDs, internal anchors and the public-only output boundary. Manual browser checks cover mobile navigation, locale switching, result expansion, district selection and FAQ disclosure.
-
-## Research pages and search visibility
-
-`npm run build` generates 20 Hungarian/English research pages through
-`scripts/build-research.mjs`: overview, methodology, district hub and seven
-eligible districts per language. Values come from the published `#adat` JSON
-on the Hungarian homepage. Edit explanatory copy in the generator, not in the
-generated pages. Existing appearances pages remain hand-authored.
-
-The build publishes `robots.txt` and `sitemap.xml`, unique canonicals, reciprocal
-language links and Article/CollectionPage + BreadcrumbList structured data.
-Research tables and limitations are server-readable HTML, without requiring JS.
-`npm run check` verifies research values against the source, district exclusion
-warnings, local links, headings, structured data and sitemap membership.
-
-After production deployment: verify the custom domain, redirects and crawl
-access, submit the sitemap in the owner's search-console accounts, and monitor
-indexing. These changes do not guarantee inclusion in AI-generated answers.

@@ -25,7 +25,6 @@ for (const page of PAGES) {
     .replace(/(href|src)="(\.\.\/)?(assets|docs)\//g, (m, attr, rel, dir) => `${attr}="${depth}${rel ?? ''}${dir}/`)
     .replace(/href="(\.\.\/)?(ertesites|notify)\/index\.html"/g, () => `href="${page.cta}"`)
     .replace(/href="(adatkezeles|privacy)\/index\.html"/g, (m, dir) => `href="${depth}${dir}/index.html"`)
-    .replace(/href="(kutatas|modszertan|jarasok|research|methodology|districts)\/index\.html"/g, (m, dir) => `href="${depth}${dir}/index.html"`)
     .replace(/href="(megjelenesek|appearances)\/index\.html"/g, (m, dir) => `href="${depth}${dir}/index.html"${page.file === dir + '/index.html' || page.file === 'en/' + dir + '/index.html' ? ' aria-current="page"' : ''}`)
     .replace(/<a class="lang"[^>]*>[A-Z]+<\/a>/, `<a class="lang" href="${page.lang.href}" hreflang="${page.lang.code}" lang="${page.lang.code}" title="${page.lang.title}">${page.lang.label}</a>`);
 
