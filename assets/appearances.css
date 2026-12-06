@@ -1,0 +1,25 @@
+.appearances-intro{padding:48px 0 42px;background:linear-gradient(140deg,var(--mist),var(--paper) 75%)}
+.appearance-back{display:inline-block;margin-bottom:32px;font-size:14px;text-decoration:none}
+.appearances-intro h1{max-width:850px;margin:0 0 20px;font-size:clamp(34px,5vw,62px);line-height:1.08;letter-spacing:-.04em;color:var(--deep)}
+.appearances-intro .lead{max-width:720px;margin:0}
+.appearances-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;padding-top:36px;padding-bottom:72px}
+.appearance-card{overflow:hidden;border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:var(--shadow)}
+.appearance-visual{display:block;position:relative;overflow:hidden;background:var(--mist);aspect-ratio:16/9}
+.appearance-visual img{width:100%;height:100%;object-fit:cover;display:block}
+.video-visual img{transition:transform .25s}
+.video-visual:hover img{transform:scale(1.025)}
+.play-icon{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:60px;height:60px;border-radius:50%;color:#fff;background:var(--deep);border:2px solid #fff;font-size:23px;padding-left:4px;box-shadow:0 4px 20px #0004}
+.appearance-copy{padding:clamp(22px,3vw,34px)}
+.appearance-copy .eyebrow{margin-bottom:8px;font-size:11px}
+.appearance-source{font-size:13px;color:var(--muted);margin:0 0 14px}
+.appearance-copy h2{font-size:clamp(23px,2.4vw,30px);line-height:1.2;letter-spacing:-.025em;margin:0 0 18px;color:var(--deep)}
+.appearance-copy>p:not(.appearance-source){font-size:16px;line-height:1.65;color:var(--ink-2)}
+.appearance-link{display:inline-flex;align-items:center;gap:12px;min-height:44px;font-weight:700;font-size:15px;text-decoration:none;border-bottom:1px solid var(--light)}
+.appearance-link:hover{border-color:var(--teal)}
+.conference-card{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+.conference-card .appearance-visual{aspect-ratio:auto;min-height:380px}
+.conference-card .appearance-visual img{object-position:center}
+.appearance-credits{font-size:14px!important}
+.appearance-file{display:block;font-size:12px;color:var(--muted);margin-top:10px}
+@media(max-width:720px){.appearances-grid{grid-template-columns:1fr;gap:24px;padding-bottom:40px}.conference-card{grid-column:auto;display:block}.conference-card .appearance-visual{aspect-ratio:4/3;min-height:0}.appearances-intro{padding:32px 0}.appearance-back{margin-bottom:24px}}
+@media(prefers-reduced-motion:reduce){.video-visual img{transition:none}}

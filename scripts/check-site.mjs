@@ -36,7 +36,7 @@ for (const privatePath of ['reference/', 'scripts/', '.git/']) {
   try { await access(new URL(privatePath, root)); present = true; } catch {}
   assert(!present, `${privatePath} must not be published`);
 }
-for (const page of ['adatkezeles/index.html', 'en/privacy/index.html', 'ertesites/index.html', 'en/notify/index.html']) {
+for (const page of ['megjelenesek/index.html', 'en/appearances/index.html', 'adatkezeles/index.html', 'en/privacy/index.html', 'ertesites/index.html', 'en/notify/index.html']) {
   const html = await readFile(new URL(page, root), 'utf8');
   for (const [, attr] of stripScripts(html).matchAll(/(?:href|src)="([^"]+)"/g)) {
     if (/^(?:https?:|data:|mailto:|tel:|#|\/\/)/.test(attr)) continue;

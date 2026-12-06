@@ -310,7 +310,7 @@ footer{background:#122028;color:var(--light);padding:clamp(48px,6vw,72px) 0 40px
 @media (max-width:560px){.fgrid{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.track i,.gauge-card .arc{transition:none}}
 /* ── Restored original, with the redesign navbar, footer and logo links ── */
-header.top .wrap{max-width:1400px;height:80px;gap:14px}
+header.top .wrap{max-width:1600px;height:80px;gap:14px}
 header.top .brand{gap:10px;line-height:1.05;font-size:20px;font-weight:700;letter-spacing:-.02em;min-height:44px}
 .brand-name>span{display:block;font-size:12.5px;font-weight:500;letter-spacing:0;margin-top:4px;color:var(--ink-2)}
 header.top .mark,header.top .mark svg{height:38px;width:38px}
@@ -323,7 +323,7 @@ header.top .nav-btn{display:inline-flex;align-items:center;min-height:44px;paddi
 header.top .nav-btn:hover{background:var(--teal)}
 header.top .lang{border-radius:999px;min-height:44px;min-width:46px;justify-content:center;padding:0 12px}
 @media(max-width:1280px){header.top nav.main>a{padding:0 9px;font-size:12.5px}header.top .nav-btn{padding:0 14px}}
-@media(max-width:1180px){
+@media(max-width:1440px){
   header.top .menu-btn{display:inline-flex;align-items:center;margin-left:auto;border-radius:999px;height:44px;padding:0 16px}
   header.top .nav-btn{display:none}
   header.top nav.main{display:none;position:absolute;left:var(--pad);right:var(--pad);top:76px;padding:10px;border-radius:20px;background:#fff;box-shadow:0 18px 40px rgba(18,32,40,.1);flex-direction:column;align-items:stretch;gap:2px;max-height:calc(100dvh - 90px);overflow-y:auto}
@@ -418,13 +418,13 @@ header.top nav.main .nav-dd .dd{position:absolute;left:0;top:calc(100% + 10px);m
 header.top nav.main .nav-dd .dd a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;font-size:14px;color:var(--ink);text-decoration:none;white-space:nowrap}
 header.top nav.main .nav-dd .dd a:hover{background:var(--soft)}
 header.top nav.main .nav-dd:not([open]) .dd{display:none}
-@media(max-width:1180px){
+@media(max-width:1440px){
   header.top nav.main .nav-dd .dd{position:static;min-width:0;border:0;box-shadow:none;padding:0 0 0 12px}
   header.top nav.main .nav-dd>summary{padding:12px 16px;font-size:15px}
 }
 /* Headings: never hyphenate or split words; balance the lines instead */
 h1,h2,h3,.h2,.hero h1,.intro .h2,#letoltesek .dl2 strong,.jdetail h3{hyphens:manual;-webkit-hyphens:manual;overflow-wrap:normal;word-break:normal;text-wrap:balance}
-@media(max-width:1360px){header.top nav.main>a,header.top nav.main .nav-dd>summary{padding:0 8px;font-size:12.5px}header.top .nav-btn{padding:0 13px;font-size:13px}header.top .wrap{gap:10px}}
+@media(min-width:1441px) and (max-width:1600px){header.top nav.main>a,header.top nav.main .nav-dd>summary{padding:0 8px;font-size:12.5px}header.top .nav-btn{padding:0 13px;font-size:13px}header.top .wrap{gap:10px}}
 /* Consent line under the form */
 .you .consent{display:flex;gap:10px;align-items:flex-start;margin:4px 0 16px;font-size:14.5px;line-height:1.45;color:var(--ink-2)}
 .you .consent input{margin:0;width:18px;height:18px;flex:none;accent-color:var(--deep);cursor:pointer}
