@@ -29,35 +29,140 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "Dataset",
-   "@id": "https://balatonjohelyindex.hu/#dataset-2026",
-   "name": "Balaton Jó Hely Index 2026",
-   "description": "A Balaton Jó Hely Index 2026-os alapmérése. Az index értéke 64,0 pont a 0–100 skálán, 1048 érvényes válasz alapján: 632 lakossági és nyaralótulajdonosi, 246 szolgáltatói és 170 vendégválasz. Nyolc részterület: Percepció 84,4; Kínálat 73,6; Szolgáltatásminőség 68,0; Versenypozíció 66,1; Élhetőség 60,1; Mobilitás 58,1; Környezet 55,3; Irányítás 46,7. A mérés a Balaton Kiemelt Üdülőkörzet tizenegy járására és 180 településére terjed ki; járási index hét járásra volt kiszámítható.",
-   "url": "https://balatonjohelyindex.hu/",
-   "license": "https://creativecommons.org/licenses/by/4.0/",
-   "temporalCoverage": "2026",
-   "spatialCoverage": {"@type": "Place", "name": "Balaton Kiemelt Üdülőkörzet, Magyarország"},
-   "variableMeasured": ["Percepció", "Kínálat", "Szolgáltatásminőség", "Versenypozíció", "Élhetőség", "Mobilitás", "Környezet", "Irányítás"],
-   "measurementTechnique": "Kérdőíves percepciós mérés hétfokú skálán, 0–100 pontra átváltva; szereplőcsoport-szintű és részterület-szintű egyenlő súlyozású átlagolás.",
-   "creator": {"@type": "Organization", "name": "Balaton Jó Hely Index"}
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {"@type": "Question", "name": "Jó eredmény a 64,0 pont a Balaton Jó Hely Indexben?", "acceptedAnswer": {"@type": "Answer", "text": "Sem jó, sem rossz. A 2026-os mérés az első teljes adatfelvétel, ezért az értéke viszonyítási alap, nem osztályzat. Az információ abban van, hogy a nyolc részterület hol áll egymáshoz képest, és hogy a következő években merre mozdulnak."}},
-    {"@type": "Question", "name": "Kiket kérdeztek meg a Balaton Jó Hely Index méréséhez?", "acceptedAnswer": {"@type": "Answer", "text": "Három csoportot: a Balaton Kiemelt Üdülőkörzetben élőket és nyaralótulajdonosokat (632 válasz), a turisztikai vállalkozásokat (246 válasz) és a vendégeket (170 válasz), összesen 1048 érvényes válasz. Készült önkormányzati kérdőív is 34 válasszal, de az elemszám és a területi eloszlás miatt nem került be az indexbe."}},
-    {"@type": "Question", "name": "Reprezentatív a Balaton Jó Hely Index kutatása?", "acceptedAnswer": {"@type": "Answer", "text": "A lakossági, a szolgáltatói és a vendégminta önkéntes kitöltésen alapul, tehát nem valószínűségi minta. A járások eltérő válaszszámát területi kiegyenlítés kezeli; enélkül az index 64,0 helyett 63,4 pont volna, vagyis a mintaösszetétel egy ponton belül mozgatja az eredményt. Ezért nem egyetlen év értékét kell nézni, hanem az évek közötti elmozdulást, változatlan módszerrel mérve."}},
-    {"@type": "Question", "name": "Miért nem szerepel minden járás a Balaton Jó Hely Indexben?", "acceptedAnswer": {"@type": "Answer", "text": "A járási index feltétele, hogy mind a nyolc részterület értelmezhető legyen, és legalább két szereplőcsoport elérje az elemszámküszöböt. Az üdülőkörzet tizenegy járásából ez 2026-ban hétben teljesült. A hiány nem rossz eredményt jelent, hanem kevés adatot."}},
-    {"@type": "Question", "name": "Melyik a legjobb balatoni járás?", "acceptedAnswer": {"@type": "Answer", "text": "Ilyen a mérésből nem olvasható ki. A hét járás között összesen tizenkét pont a különbség, az élmezőnyben egy pontnál kevesebb: ez a mérés pontosságán belül van. Csak a mezőny két vége között van érdemi eltérés."}},
-    {"@type": "Question", "name": "Mit mond a Balaton Jó Hely Index a tó állapotáról?", "acceptedAnswer": {"@type": "Answer", "text": "A mérés nem a tó fizikai állapotát rögzíti, hanem azt, amit a szereplők érzékelnek belőle. A vízminőség, a partvédelem és a táji értékek megítélése 33,2 pont, a mérés egyik legalacsonyabb értéke, és a járások között alig különbözik. A tényadatokat a vízügyi és a természetvédelmi szervek mérik."}},
-    {"@type": "Question", "name": "Elutasítják a helyiek a turizmust a Balatonnál?", "acceptedAnswer": {"@type": "Answer", "text": "Nem. A lakossági válaszadók 77,2 pontra értékelik azt az állítást, hogy a turizmus maradjon meghatározó fejlesztési irány. A nyílt válaszokban is többen kérnek másfajta (hosszabb szezonú, jobb minőségű) turizmust, mint kevesebbet. A kifogás a terhelésre és a döntésekbe való beleszólás hiányára vonatkozik, nem magára a turizmusra."}},
-    {"@type": "Question", "name": "Hogyan idézhetők a Balaton Jó Hely Index adatai?", "acceptedAnswer": {"@type": "Answer", "text": "Az eredmények szabadon idézhetők a forrás megjelölésével: Balaton Jó Hely Index, 2026. Az idézésnél fel kell tüntetni a mérési évet és azt, hogy percepciós mérésről van szó."}}
-   ]
-  }
- ]
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dataset",
+      "@id": "https://balatonjohelyindex.hu/#dataset-2026",
+      "name": "Balaton Jó Hely Index 2026",
+      "description": "A Balaton Jó Hely Index 2026-os alapmérése. Az index értéke 64,0 pont a 0–100 skálán, 1048 érvényes válasz alapján: 632 lakossági és nyaralótulajdonosi, 246 szolgáltatói és 170 vendégválasz. Nyolc részterület: Percepció 84,4; Kínálat 73,6; Szolgáltatásminőség 68,0; Versenypozíció 66,1; Élhetőség 60,1; Mobilitás 58,1; Környezet 55,3; Irányítás 46,7. A mérés a Balaton Kiemelt Üdülőkörzet tizenegy járására és 180 településére terjed ki; járási index hét járásra volt kiszámítható.",
+      "url": "https://balatonjohelyindex.hu/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "temporalCoverage": "2026",
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Balaton Kiemelt Üdülőkörzet, Magyarország"
+      },
+      "variableMeasured": [
+        "Percepció",
+        "Kínálat",
+        "Szolgáltatásminőség",
+        "Versenypozíció",
+        "Élhetőség",
+        "Mobilitás",
+        "Környezet",
+        "Irányítás"
+      ],
+      "measurementTechnique": "Kérdőíves percepciós mérés hétfokú skálán, 0–100 pontra átváltva; szereplőcsoport-szintű és részterület-szintű egyenlő súlyozású átlagolás.",
+      "creator": {
+        "@type": "Organization",
+        "name": "Balaton Jó Hely Index"
+      },
+      "contributor": {
+        "@type": "Role",
+        "roleName": "Projektvezető",
+        "contributor": {
+          "@id": "https://balatonjohelyindex.hu/#schmutz-adam"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Jó eredmény a 64,0 pont a Balaton Jó Hely Indexben?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sem jó, sem rossz. A 2026-os mérés az első teljes adatfelvétel, ezért az értéke viszonyítási alap, nem osztályzat. Az információ abban van, hogy a nyolc részterület hol áll egymáshoz képest, és hogy a következő években merre mozdulnak."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kiket kérdeztek meg a Balaton Jó Hely Index méréséhez?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Három csoportot: a Balaton Kiemelt Üdülőkörzetben élőket és nyaralótulajdonosokat (632 válasz), a turisztikai vállalkozásokat (246 válasz) és a vendégeket (170 válasz), összesen 1048 érvényes válasz. Készült önkormányzati kérdőív is 34 válasszal, de az elemszám és a területi eloszlás miatt nem került be az indexbe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Reprezentatív a Balaton Jó Hely Index kutatása?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A lakossági, a szolgáltatói és a vendégminta önkéntes kitöltésen alapul, tehát nem valószínűségi minta. A járások eltérő válaszszámát területi kiegyenlítés kezeli; enélkül az index 64,0 helyett 63,4 pont volna, vagyis a mintaösszetétel egy ponton belül mozgatja az eredményt. Ezért nem egyetlen év értékét kell nézni, hanem az évek közötti elmozdulást, változatlan módszerrel mérve."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Miért nem szerepel minden járás a Balaton Jó Hely Indexben?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A járási index feltétele, hogy mind a nyolc részterület értelmezhető legyen, és legalább két szereplőcsoport elérje az elemszámküszöböt. Az üdülőkörzet tizenegy járásából ez 2026-ban hétben teljesült. A hiány nem rossz eredményt jelent, hanem kevés adatot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Melyik a legjobb balatoni járás?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ilyen a mérésből nem olvasható ki. A hét járás között összesen tizenkét pont a különbség, az élmezőnyben egy pontnál kevesebb: ez a mérés pontosságán belül van. Csak a mezőny két vége között van érdemi eltérés."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mit mond a Balaton Jó Hely Index a tó állapotáról?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A mérés nem a tó fizikai állapotát rögzíti, hanem azt, amit a szereplők érzékelnek belőle. A vízminőség, a partvédelem és a táji értékek megítélése 33,2 pont, a mérés egyik legalacsonyabb értéke, és a járások között alig különbözik. A tényadatokat a vízügyi és a természetvédelmi szervek mérik."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Elutasítják a helyiek a turizmust a Balatonnál?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nem. A lakossági válaszadók 77,2 pontra értékelik azt az állítást, hogy a turizmus maradjon meghatározó fejlesztési irány. A nyílt válaszokban is többen kérnek másfajta (hosszabb szezonú, jobb minőségű) turizmust, mint kevesebbet. A kifogás a terhelésre és a döntésekbe való beleszólás hiányára vonatkozik, nem magára a turizmusra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hogyan idézhetők a Balaton Jó Hely Index adatai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Az eredmények szabadon idézhetők a forrás megjelölésével: Balaton Jó Hely Index, 2026. Az idézésnél fel kell tüntetni a mérési évet és azt, hogy percepciós mérésről van szó."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://balatonjohelyindex.hu/#schmutz-adam",
+      "name": "Schmutz Ádám",
+      "givenName": "Ádám",
+      "familyName": "Schmutz",
+      "jobTitle": "Digitális turisztikai szakértő",
+      "description": "Schmutz Ádám nemzetközi szinten jegyzett és elismert digitális turisztikai szakértő, több mint tízéves szakmai tapasztalattal. Konferenciák meghívott előadója, nemzetközi publikációk szerzője. Szakértelméért vállalatok, nemzeti turisztikai szervezetek (NTO-k) és desztinációmenedzsment-szervezetek (DMO-k) keresik meg nemzetközi szinten. Szakterülete a mesterséges intelligencia turisztikai alkalmazása, az adatvezérelt desztinációfejlesztés és a turizmusstratégia. A Novitatis és a nemzetközi piacon működő Visible Tourism alapítója, a Pannon Egyetem doktorandusza és a Balaton Jó Hely Index projektvezetője.",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Pannon Egyetem"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "Novitatis",
+      "founder": {
+        "@id": "https://balatonjohelyindex.hu/#schmutz-adam"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "Visible Tourism",
+      "founder": {
+        "@id": "https://balatonjohelyindex.hu/#schmutz-adam"
+      }
+    }
+  ]
 }
 </script>
 <link rel="stylesheet" href="assets/site.css">

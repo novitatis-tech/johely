@@ -30,36 +30,141 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "Dataset",
-   "@id": "https://balatonjohelyindex.hu/#dataset-2026",
-   "name": "Balaton Good Place Index 2026",
-   "description": "The 2026 baseline measurement of the Balaton Good Place Index. The index value is 64.0 points on a 0–100 scale, based on 1,048 valid responses: 632 from residents and second-home owners, 246 from tourism businesses and 170 from visitors. Eight dimensions: Perception 84.4; Offer 73.6; Service quality 68.0; Competitive position 66.1; Liveability 60.1; Mobility 58.1; Environment 55.3; Governance 46.7. The measurement covers the eleven districts and 180 municipalities of the Lake Balaton Resort Area; a district-level index could be calculated for seven districts.",
-   "url": "https://balatonjohelyindex.hu/en/",
-   "inLanguage": "en",
-   "license": "https://creativecommons.org/licenses/by/4.0/",
-   "temporalCoverage": "2026",
-   "spatialCoverage": {"@type": "Place", "name": "Lake Balaton Resort Area, Hungary"},
-   "variableMeasured": ["Perception", "Offer", "Service quality", "Competitive position", "Liveability", "Mobility", "Environment", "Governance"],
-   "measurementTechnique": "Questionnaire-based perception survey on a seven-point scale, converted to 0–100 points; equal-weight averaging at stakeholder-group and dimension level.",
-   "creator": {"@type": "Organization", "name": "Balaton Good Place Index"}
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {"@type": "Question", "name": "Is 64.0 points a good result in the Balaton Good Place Index?", "acceptedAnswer": {"@type": "Answer", "text": "Neither good nor bad. The 2026 survey is the first full data collection, so its value is a baseline, not a grade. The information lies in where the eight dimensions stand relative to each other, and in which direction they move in the coming years."}},
-    {"@type": "Question", "name": "Who was surveyed for the Balaton Good Place Index?", "acceptedAnswer": {"@type": "Answer", "text": "Three groups: residents and second-home owners of the Lake Balaton Resort Area (632 responses), tourism businesses (246 responses) and visitors (170 responses), a total of 1,048 valid responses. A municipal questionnaire was also run with 34 responses, but it was not included in the index because of the sample size and its territorial distribution."}},
-    {"@type": "Question", "name": "Is the Balaton Good Place Index survey representative?", "acceptedAnswer": {"@type": "Answer", "text": "The resident, business and visitor samples are based on voluntary participation, so they are not probability samples. Differences in response numbers between districts are handled by territorial balancing; without it the index would be 63.4 instead of 64.0 points, meaning that sample composition moves the result within one point. That is why the year-on-year movement, measured with an unchanged method, matters more than any single year's value."}},
-    {"@type": "Question", "name": "Why are not all districts included in the Balaton Good Place Index?", "acceptedAnswer": {"@type": "Answer", "text": "A district index requires all eight dimensions to be interpretable and at least two stakeholder groups to reach the sample-size threshold. In 2026 this was met in seven of the resort area's eleven districts. A missing value does not mean a poor result, only too little data."}},
-    {"@type": "Question", "name": "Which is the best district at Lake Balaton?", "acceptedAnswer": {"@type": "Answer", "text": "The survey cannot answer that. The seven districts are spread across twelve points in total, and the leading districts are less than one point apart: within the precision of the measurement. Only the two ends of the field differ meaningfully."}},
-    {"@type": "Question", "name": "What does the Balaton Good Place Index say about the state of the lake?", "acceptedAnswer": {"@type": "Answer", "text": "The survey does not record the physical state of the lake but how stakeholders perceive it. The protection of water quality, the shoreline and landscape values scores 33.2 points, one of the lowest values in the survey, and it hardly differs between districts. The factual data are measured by the water-management and nature-conservation authorities."}},
-    {"@type": "Question", "name": "Do locals reject tourism at Lake Balaton?", "acceptedAnswer": {"@type": "Answer", "text": "No. Residents rate the statement that tourism should remain a defining direction of development at 77.2 points. In the open-ended answers, more people ask for a different kind of tourism (a longer season, higher quality) than for less of it. The objection concerns the pressure and the lack of a say in decisions, not tourism itself."}},
-    {"@type": "Question", "name": "How can the data of the Balaton Good Place Index be cited?", "acceptedAnswer": {"@type": "Answer", "text": "The results may be freely cited with attribution: Balaton Good Place Index, 2026. Citations should state the survey year and that this is a perception-based measurement."}}
-   ]
-  }
- ]
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dataset",
+      "@id": "https://balatonjohelyindex.hu/#dataset-2026",
+      "name": "Balaton Good Place Index 2026",
+      "description": "The 2026 baseline measurement of the Balaton Good Place Index. The index value is 64.0 points on a 0–100 scale, based on 1,048 valid responses: 632 from residents and second-home owners, 246 from tourism businesses and 170 from visitors. Eight dimensions: Perception 84.4; Offer 73.6; Service quality 68.0; Competitive position 66.1; Liveability 60.1; Mobility 58.1; Environment 55.3; Governance 46.7. The measurement covers the eleven districts and 180 municipalities of the Lake Balaton Resort Area; a district-level index could be calculated for seven districts.",
+      "url": "https://balatonjohelyindex.hu/en/",
+      "inLanguage": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "temporalCoverage": "2026",
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Lake Balaton Resort Area, Hungary"
+      },
+      "variableMeasured": [
+        "Perception",
+        "Offer",
+        "Service quality",
+        "Competitive position",
+        "Liveability",
+        "Mobility",
+        "Environment",
+        "Governance"
+      ],
+      "measurementTechnique": "Questionnaire-based perception survey on a seven-point scale, converted to 0–100 points; equal-weight averaging at stakeholder-group and dimension level.",
+      "creator": {
+        "@type": "Organization",
+        "name": "Balaton Good Place Index"
+      },
+      "contributor": {
+        "@type": "Role",
+        "roleName": "Project lead",
+        "contributor": {
+          "@id": "https://balatonjohelyindex.hu/#schmutz-adam"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is 64.0 points a good result in the Balaton Good Place Index?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Neither good nor bad. The 2026 survey is the first full data collection, so its value is a baseline, not a grade. The information lies in where the eight dimensions stand relative to each other, and in which direction they move in the coming years."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who was surveyed for the Balaton Good Place Index?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Three groups: residents and second-home owners of the Lake Balaton Resort Area (632 responses), tourism businesses (246 responses) and visitors (170 responses), a total of 1,048 valid responses. A municipal questionnaire was also run with 34 responses, but it was not included in the index because of the sample size and its territorial distribution."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the Balaton Good Place Index survey representative?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The resident, business and visitor samples are based on voluntary participation, so they are not probability samples. Differences in response numbers between districts are handled by territorial balancing; without it the index would be 63.4 instead of 64.0 points, meaning that sample composition moves the result within one point. That is why the year-on-year movement, measured with an unchanged method, matters more than any single year's value."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are not all districts included in the Balaton Good Place Index?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A district index requires all eight dimensions to be interpretable and at least two stakeholder groups to reach the sample-size threshold. In 2026 this was met in seven of the resort area's eleven districts. A missing value does not mean a poor result, only too little data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which is the best district at Lake Balaton?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The survey cannot answer that. The seven districts are spread across twelve points in total, and the leading districts are less than one point apart: within the precision of the measurement. Only the two ends of the field differ meaningfully."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the Balaton Good Place Index say about the state of the lake?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The survey does not record the physical state of the lake but how stakeholders perceive it. The protection of water quality, the shoreline and landscape values scores 33.2 points, one of the lowest values in the survey, and it hardly differs between districts. The factual data are measured by the water-management and nature-conservation authorities."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do locals reject tourism at Lake Balaton?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Residents rate the statement that tourism should remain a defining direction of development at 77.2 points. In the open-ended answers, more people ask for a different kind of tourism (a longer season, higher quality) than for less of it. The objection concerns the pressure and the lack of a say in decisions, not tourism itself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can the data of the Balaton Good Place Index be cited?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The results may be freely cited with attribution: Balaton Good Place Index, 2026. Citations should state the survey year and that this is a perception-based measurement."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://balatonjohelyindex.hu/#schmutz-adam",
+      "name": "Ádám Schmutz",
+      "givenName": "Ádám",
+      "familyName": "Schmutz",
+      "jobTitle": "Digital tourism expert",
+      "description": "Ádám Schmutz is an internationally recognised digital tourism expert with more than ten years of professional experience. He is an invited conference speaker and an author of international publications. Companies, national tourism organisations (NTOs) and destination management organisations (DMOs) seek his expertise internationally. He specialises in applications of artificial intelligence in tourism, data-driven destination development and tourism strategy. He is the founder of Novitatis and Visible Tourism, which operates internationally, a doctoral researcher at the University of Pannonia, and the project lead of the Balaton Good Place Index.",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Pannonia"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "Novitatis",
+      "founder": {
+        "@id": "https://balatonjohelyindex.hu/#schmutz-adam"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "Visible Tourism",
+      "founder": {
+        "@id": "https://balatonjohelyindex.hu/#schmutz-adam"
+      }
+    }
+  ]
 }
 </script>
 <link rel="stylesheet" href="../assets/site.css">
